@@ -1,1 +1,1 @@
-# ci-quality-gates-sample
+# CI Quality Gates sample project.
